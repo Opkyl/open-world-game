@@ -1,0 +1,1 @@
+{"author":"Zou Yong","description":"Mistbound Isles — a tiny open-world archipelago adventure drawn entirely in code.","license":"MIT","name":"mistbound-isles","private":true,"scripts":{"pack":"node main.ts","test":"node tests/open-world.test.mjs"},"type":"module","version":"1.0.0"}

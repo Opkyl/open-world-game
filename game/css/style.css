@@ -1,0 +1,67 @@
+/* Mistbound Isles — page shell. The game itself is one 1280x720 canvas;
+   this sheet only centers it on a deep-sea backdrop. */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, "Noto Sans CJK SC", sans-serif;
+  background:
+    radial-gradient(1200px 600px at 50% -10%, #1d84a6 0%, rgba(29, 132, 166, 0) 60%),
+    linear-gradient(180deg, #0b3548 0%, #072636 100%);
+  color: #d8f0f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  width: 100%;
+}
+
+canvas#game {
+  display: block;
+  width: min(100%, calc((100vh - 70px) * 16 / 9));
+  aspect-ratio: 16 / 9;
+  height: auto;
+  background: #0d5273;
+  border: 2px solid rgba(245, 197, 90, 0.55);
+  border-radius: 10px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.caption {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+  color: #9fd8ea;
+  max-width: 880px;
+}
+
+/* In a 1280x720 screenshot frame the canvas must fill the viewport
+   exactly, edge to edge, with no caption or border showing. */
+@media (max-width: 1300px) and (max-height: 760px) {
+  body { display: block; }
+  .stage { padding: 0; gap: 0; }
+  canvas#game {
+    width: 100vw;
+    height: 100vh;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .caption { display: none; }
+}
