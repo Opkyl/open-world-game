@@ -1,9 +1,8 @@
 # Mistbound Isles 《雾海群岛》
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--open--world--game--20261224--0000-2ea44f)](https://make.fun)
-[![reward](https://img.shields.io/badge/reward-%24175%20%2F%20top%2050-gold)](https://make.fun)
-[![rank](https://img.shields.io/badge/rank-pending-lightgrey)](https://github.com/Opkyl/open-world-game)
-[![repo](https://img.shields.io/badge/GitHub-Opkyl%2Fopen--world--game-24292e)](https://github.com/Opkyl/open-world-game)
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/Opkyl/open-world-game/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/Opkyl/open-world-game/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A tiny **open-world archipelago adventure** that runs in the browser.
